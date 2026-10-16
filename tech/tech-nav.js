@@ -8,6 +8,7 @@
 
 // カテゴリの表示名。ここに無いカテゴリは slug をそのまま表示する。
 var CATEGORY_LABELS = {
+  'game-environment': 'ゲーム背景制作',
   'houdini-nodes': 'Houdini ノード早見',
   'houdini-solaris': 'Houdini Solaris / Karma',
   'houdini-modeling': 'Houdini モデリング',
